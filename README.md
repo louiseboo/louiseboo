@@ -10,15 +10,15 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://louiseboo.github.io/FlavorFlora/"><img src="assets/flavorflora.png" alt="香菜、辣椒和八角的标本图" width="100%"></a>
-      <h3><a href="https://github.com/louiseboo/FlavorFlora">食趣园 · FlavorFlora</a></h3>
-      <p>一本可以玩的食物图鉴。认叶子，闻香气，再猜猜几粒芝麻能和一粒大豆一样重。</p>
-      <a href="https://louiseboo.github.io/FlavorFlora/"><strong>翻开图鉴 ↗</strong></a>　<a href="https://louiseboo.github.io/FlavorFlora/#balance">玩种子天平</a>
+      <h3><a href="https://github.com/louiseboo/FlavorFlora">食趣园</a></h3>
+      <p>认叶子，辨香料。再称一称，几粒芝麻能和一粒大豆一样重？</p>
+      <a href="https://louiseboo.github.io/FlavorFlora/"><strong>翻开图鉴 ↗</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/louiseboo/food-product-cards"><img src="assets/product-cards.png" alt="罗勒番茄佛卡夏和分层示意图" width="100%"></a>
-      <h3><a href="https://github.com/louiseboo/food-product-cards">食品产品卡 · Food Product Cards</a></h3>
-      <p>把三明治一层层拆开，在一张卡上讲清楚配料、口感和产品设计。还能生成离线菜单。</p>
-      <a href="https://github.com/louiseboo/food-product-cards"><strong>看产品卡 ↗</strong></a>　<a href="https://github.com/louiseboo/food-product-cards/blob/main/examples/demo.json">试用示例</a>
+      <h3><a href="https://github.com/louiseboo/food-product-cards">食品产品卡</a></h3>
+      <p>把三明治一层层拆开，在一张卡上讲清配料、口感和设计思路。</p>
+      <a href="https://github.com/louiseboo/food-product-cards"><strong>试做一张 ↗</strong></a>
     </td>
   </tr>
 </table>
