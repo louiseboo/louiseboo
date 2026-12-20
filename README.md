@@ -1,19 +1,26 @@
-<img src="assets/profile-banner.png" alt="Louise · Food × AI — 暖白与砖红的食品和 AI 工作室" width="100%" />
+<a href="https://louiseboo.github.io/FlavorFlora/#letter"><img width="100%" src="assets/profile-banner.png" alt="Louise Lu · Food R&D and Design · 把好奇心带上餐桌。"></a>
 
 ### 你好，我是 Louise。
 
-食品研发出身，喜欢琢磨好吃的产品，也喜欢把工作里反复遇到的问题，做成用得上的工具。
+我做食品研发。吃一块三明治，会好奇番茄为什么要切这么厚。闻到一把香菜，又想知道它和香料罐里那颗芫荽籽有什么关系。
 
-在这里，记录我把 **食品、设计和 AI** 放在一起的尝试。
+我相信，**懂得吃，是一种高级的审美。** 大人和孩子，都值得认识自己餐桌上的食物。
 
-#### 食品与产品 · Selected work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://louiseboo.github.io/FlavorFlora/"><img src="assets/flavorflora.png" alt="香菜、辣椒和八角的标本图" width="100%"></a>
+      <h3><a href="https://github.com/louiseboo/FlavorFlora">食趣园 · FlavorFlora</a></h3>
+      <p>一本可以玩的食物图鉴。认叶子，闻香气，再猜猜几粒芝麻能和一粒大豆一样重。</p>
+      <a href="https://louiseboo.github.io/FlavorFlora/"><strong>翻开图鉴 ↗</strong></a>　<a href="https://louiseboo.github.io/FlavorFlora/#balance">玩种子天平</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/louiseboo/food-product-cards"><img src="assets/product-cards.png" alt="罗勒番茄佛卡夏和分层示意图" width="100%"></a>
+      <h3><a href="https://github.com/louiseboo/food-product-cards">食品产品卡 · Food Product Cards</a></h3>
+      <p>把三明治一层层拆开，在一张卡上讲清楚配料、口感和产品设计。还能生成离线菜单。</p>
+      <a href="https://github.com/louiseboo/food-product-cards"><strong>看产品卡 ↗</strong></a>　<a href="https://github.com/louiseboo/food-product-cards/blob/main/examples/demo.json">试用示例</a>
+    </td>
+  </tr>
+</table>
 
-| [食品产品卡](https://github.com/louiseboo/food-product-cards) | [产品平台](https://github.com/louiseboo/product-platform) |
-| :--- | :--- |
-| 产品卡、菜单模板与配料拆解图，让产品信息更直观。 | 食品项目与研发工作的线上入口，连接项目管理、产品测试和产品研发。 |
-
-#### AI 与日常 · Learning by doing
-
-关注 AI 怎样接住真实工作：整理信息、串联流程，也给人的判断留出空间。
-
-[Raven](https://github.com/louiseboo/Raven) · [EverOS](https://github.com/louiseboo/EverOS) 是我用于学习与本地实践的个人分叉，原项目来自 [EverMind AI](https://github.com/EverMind-AI)。
+**你最近一次在饭桌上问「为什么」，是为了哪道菜？** [把问题留给我](https://github.com/louiseboo/FlavorFlora/issues/new/choose)。
