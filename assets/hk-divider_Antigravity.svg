@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 34" width="1184" height="34" fill="none">
+  <line x1="8" y1="17" x2="438" y2="17" stroke="#ECDCD4" stroke-width="1.25"/>
+  <g transform="translate(454, 6)">
+    <path d="M14 11 C8 4, 2 5, 3 11 C2 17, 8 18, 14 11 Z" fill="#C94038" stroke="#3B1F16" stroke-width="1.6"/>
+    <path d="M22 11 C28 4, 34 5, 33 11 C34 17, 28 18, 22 11 Z" fill="#C94038" stroke="#3B1F16" stroke-width="1.6"/>
+    <circle cx="18" cy="11" r="4" fill="#C94038" stroke="#3B1F16" stroke-width="1.6"/>
+  </g>
+  <text x="504" y="21" fill="#7A5C50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.4">OPEN-SOURCE CREATIONS</text>
+  <line x1="734" y1="17" x2="1176" y2="17" stroke="#ECDCD4" stroke-width="1.25"/>
+</svg>
